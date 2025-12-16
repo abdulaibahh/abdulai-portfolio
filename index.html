@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulai Bah | Front-End Developer</title>
+    <meta name="description" content="Abdulai Bah - Front-End Developer & IT Student at Limkokwing University. Building modern, responsive web applications.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <img src="./images/profile.jpeg" alt="">
+            </div>
+            <div class="loading-text">
+                <h2>Abdulai Bah</h2>
+                <p>Loading Portfolio...</p>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <div class="loading-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Responsive</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">
+                  <img src="./images/profile.jpeg" alt="">
+                </a>
+                <span>Abdulai Bah</span>
+            </div>
+            
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+                <button id="downloadCV" class="btn-download">
+                    <i class="fas fa-download"></i> Download CV
+                </button>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Aspiring Front-End Developer</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span>Hello, I'm</span>
+                    <span class="gradient-text">Abdulai Bah</span>
+                </h1>
+                
+                <div class="hero-subtitle">
+                    <span id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                
+                <p class="hero-description">
+                    IT Student at Limkokwing University of Creative Technology. 
+                    I design and build modern, responsive, and user-focused web applications.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        Get In Touch
+                    </a>
+                </div>
+                
+                <div class="hero-social">
+                    <a href="https://github.com/abdulaibahh" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" class="social-link">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="mailto:abdulai.bah.lafwol@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-card">
+                <div class="card-inner">
+                    <div class="card-header">
+                        <div class="card-avatar">
+                            <img src="./images/profile.jpeg" alt="">
+                        </div>
+                        <div class="card-info">
+                            <h3>Abdulai Bah</h3>
+                            <p>Front-End Developer</p>
+                            <span class="status-badge">
+                                <i class="fas fa-circle"></i> Available for opportunities
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-stats">
+                        <div class="stat">
+                            <div class="stat-number" data-count="5">0</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="6">0</div>
+                            <div class="stat-label">Technologies</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="50">0%</div>
+                            <div class="stat-label">Satisfaction</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-tech">
+                        <h4>Tech Stack</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Git</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-status">
+                        <div class="status-info">
+                            <p><i class="fas fa-graduation-cap"></i> B.Sc. IT Student</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Freetown</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+        
+        <div class="hero-bg">
+            <div class="bg-circle circle-1"></div>
+            <div class="bg-circle circle-2"></div>
+            <div class="bg-circle circle-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <p class="section-subtitle">Passionate developer focused on creating exceptional digital experiences</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-left-column">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Personal Profile</h3>
+                        <p>I'm Abdulai Bah, an aspiring Front-End Developer currently pursuing my Information Technology degree at Limkokwing University. My passion lies in creating beautiful, functional web experiences.</p>
+                        
+                        <div class="about-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Freetown, Sierra Leone</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>B.Sc. Information Technology</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-briefcase"></i>
+                                <span>Available for Internships</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Education</h3>
+                        
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <h4>B.Sc. (Hons) Information Technology</h4>
+                                    <p class="timeline-subtitle">Limkokwing University of Creative Technology</p>
+                                    <span class="timeline-date">2024 - Present</span>
+                                    <p>Specializing in Full-Stack Development & Web Technologies</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Fun Facts</h3>
+                        
+                        <div class="facts-grid">
+                            <div class="fact">
+                                <div class="fact-number" data-count="200">0+</div>
+                                <div class="fact-label">Hours Coding</div>
+                            </div>
+                            <div class="fact">
+                                <div class="fact-number" data-count="7">0+</div>
+                                <div class="fact-label">GitHub Repos</div>
+                            </div>
+                            <div class="fact">
+                                <div class="fact-number" data-count="50">0+</div>
+                                <div class="fact-label">Commits</div>
+                            </div>
+                            <div class="fact">
+                                <div class="fact-number">24/7</div>
+                                <div class="fact-label">Learning Mode</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-right-column">
+                    <div class="fun-image-wrapper">
+                        <img src="./images/hero-background.png" alt="Young professional programmer coding at desk">
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Career Objectives</h3>
+                        
+                        <div class="objectives">
+                            <div class="objective-card short-term">
+                                <h4><i class="fas fa-rocket"></i> Short-term Goals</h4>
+                                <ul>
+                                    <li>Secure a front-end development internship</li>
+                                    <li>Build 5+ production-ready projects</li>
+                                    <li>Master TypeScript and Next.js</li>
+                                    <li>Contribute to open-source projects</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="objective-card long-term">
+                                <h4><i class="fas fa-chart-line"></i> Long-term Vision</h4>
+                                <ul>
+                                    <li>Lead front-end development teams</li>
+                                    <li>Build a SaaS product</li>
+                                    <li>Mentor aspiring developers</li>
+                                    <li>Speak at tech conferences</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Technical Interests</h3>
+                        
+                        <div class="interests-grid">
+                            <div class="interest-item">
+                                <i class="fas fa-bolt"></i>
+                                <span>Web Performance</span>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Responsive Design</span>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-universal-access"></i>
+                                <span>Accessibility</span>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-cloud"></i>
+                                <span>Cloud Computing</span>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-server"></i>
+                                <span>API Development</span>
+                            </div>
+                            <div class="interest-item">
+                                <i class="fas fa-paint-brush"></i>
+                                <span>UI/UX Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Showcasing my best work with modern technologies</p>
+            </div>
+            
+            <div class="project-filters" id="projectFilters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="htmlcss">HTML & CSS</button>
+                <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                <button class="filter-btn" data-filter="python">Python / SQL</button>
+                <button class="filter-btn" data-filter="ui">UI Design</button>
+                <button class="filter-btn" data-filter="academic">Academic Projects</button>
+            </div>
+            
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects loaded by JS -->
+            </div>
+            
+            <div class="github-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>GitHub Activity</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="10">0+</div>
+                                <div class="stat-label">Repositories</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="50">0+</div>
+                                <div class="stat-label">Commits</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="9">0+</div>
+                                <div class="stat-label">Contributions</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="5">0</div>
+                                <div class="stat-label">Stars</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">Continuously evolving toolkit to build exceptional digital experiences</p>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skills-categories" id="skillsCategories">
+                    <!-- Categories loaded by JS -->
+                </div>
+                
+                <div class="skills-details">
+                    <div class="skills-card">
+                        <div class="skills-header">
+                            <h3 id="currentCategory">Frontend Skills</h3>
+                            <p>Proficiency levels based on experience and projects</p>
+                        </div>
+                        
+                        <div class="skills-list" id="skillsList">
+                            <!-- Skills loaded by JS -->
+                        </div>
+                        
+                        <div class="skills-stats">
+                            <div class="stats-grid">
+                                <div class="stats-item">
+                                    <div class="stats-number" data-count="1000">0+</div>
+                                    <div class="stats-label">Hours Practiced</div>
+                                </div>
+                                <div class="stats-item">
+                                    <div class="stats-number" data-count="8">0+</div>
+                                    <div class="stats-label">Projects Built</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="learning-card">
+                <h3><i class="fas fa-book-open"></i> Currently Learning</h3>
+                <p>Skills I'm actively improving</p>
+                
+                <div class="learning-items">
+                    <div class="learning-item">
+                        <span>Modern JavaScript</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%"></div>
+                        </div>
+                        <span class="progress-text">40%</span>
+                    </div>
+                    <div class="learning-item">
+                        <span>Tailwind CSS</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 30%"></div>
+                        </div>
+                        <span class="progress-text">30%</span>
+                    </div>
+                    <div class="learning-item">
+                        <span>Python OOP</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 35%"></div>
+                        </div>
+                        <span class="progress-text">35%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">   
+              <div class="sidebar-card">
+                    <div class="card-header">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Professional Goals</h3>
+                    </div>
+                        
+                        <div class="goals">
+                            <div class="goal">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Secure Senior Front-End Position</span>
+                            </div>
+                            <div class="goal">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Contribute to Open Source</span>
+                            </div>
+                            <div class="goal">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Build SaaS Product</span>
+                            </div>
+                            <div class="goal">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Mentor Junior Developers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Have a project in mind or want to discuss opportunities?</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-address-card"></i> Contact Information</h3>
+                        
+                        <div class="info-items">
+                            <a href="mailto:abdulai.bah.lafwol@gmail.com" class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h4>Email</h4>
+                                    <p>abdulai.bah.lafwol@gmail.com</p>
+                                </div>
+                            </a>
+                            
+                            <a href="tel:+23275756395" class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h4>Phone</h4>
+                                    <p>+232-75756395</p>
+                                </div>
+                            </a>
+                            
+                            <a href="https://maps.google.com" target="_blank" class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-content">
+                                    <h4>Location</h4>
+                                    <p>Freetown, Sierra Leone</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-calendar-check"></i> Availability</h3>
+                        
+                        <div class="availability">
+                            <div class="availability-item">
+                                <span>Internship</span>
+                                <span class="status available">Available</span>
+                            </div>
+                            <div class="availability-item">
+                                <span>Freelance</span>
+                                <span class="status available">Available</span>
+                            </div>
+                            <div class="availability-item">
+                                <span>Full-time</span>
+                                <span class="status upcoming">2027</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <div class="form-card">
+                        <h3>Send Me a Message</h3>
+                        
+                        <form id="contactForm" action="https://formspree.io/f/xyzrakdn" method="post">
+                            <div id="formMessage" class="form-message"></div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name *</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <div class="form-footer">
+                                <p class="required-note">* Required fields</p>
+                                <button type="submit" class="btn btn-primary">
+                                    <span id="submitText">Send Message</span>
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <div class="faq-card">
+                        <h3><i class="fas fa-question-circle"></i> Frequently Asked Questions</h3>
+                        
+                        <div class="faq">
+                            <details class="faq-item">
+                                <summary>
+                                    <span>What is your typical response time?</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </summary>
+                                <p>I usually respond within 24 hours for initial inquiries.</p>
+                            </details>
+                            
+                            <details class="faq-item">
+                                <summary>
+                                    <span>Do you work remotely or on-site?</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </summary>
+                                <p>I am comfortable with both remote and on-site work arrangements.</p>
+                            </details>
+                            
+                            <details class="faq-item">
+                                <summary>
+                                    <span>What are your rates?</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </summary>
+                                <p>Rates vary based on project scope and complexity. Contact me for a detailed quote.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="./images/profile.jpeg" alt="">
+                    </div>
+                    <div>
+                        <h3>Abdulai Bah</h3>
+                        <p>Front-End Developer</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-tech">
+                    <h4>Technologies</h4>
+                    <div class="tech-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>Git</span>
+                        <span>Responsive</span>
+                    </div>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p>Freetown, Sierra Leone</p>
+                    <p>abdulai.bah.lafwol@gmail.com</p>
+                    <p>+232-75756395</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <i class="far fa-copyright"></i>
+                    <span id="currentYear"></span> Abdulai Bah. All rights reserved.
+                </div>
+                
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+            
+            <div class="footer-made">
+                <p>
+                    Made with <i class="fas fa-heart" style="color: #ff4757;"></i> 
+                    and <i class="fas fa-coffee" style="color: #ffa502;"></i> 
+                    by Abdulai Bah
+                </p>
+                <p class="built-with">Built with HTML, CSS, and JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
